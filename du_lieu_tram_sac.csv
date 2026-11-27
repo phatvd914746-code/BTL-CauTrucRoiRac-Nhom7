@@ -1,0 +1,51 @@
+[DINH]
+id,ten,la_tram_bien_ap,cong_suat_kw,vi_tri_km,dia_hinh,ghi_chu
+1,TBA Do Thi (Km0),1,1750.0,0,Do thi,"TBA 110/22kV cua ngo do thi, cong suat cap tram sac 1750kW"
+2,TBA Dong Bang (Km35),1,1750.0,35,Dong bang,"TBA 110/22kV trung tam dong bang, cong suat cap tram sac 1750kW"
+3,TBA Deo Nui (Km72),1,1600.0,72,Deo nui,"TBA 110/22kV cuoi tuyen deo nui, cong suat cap tram sac 1600kW"
+4,Tram sac Km04 (Do thi),0,350.0,4,Do thi,"Tram sac nhanh ven do, 2 tru 150kW + 1 tru 50kW"
+5,Tram sac Km09 (Do thi),0,400.0,9,Do thi,Tram sac tai nut giao khu cong nghiep
+6,Tram sac Km14 (Do thi),0,300.0,14,Do thi,Tram sac cua ngo ra ngoai thanh
+7,Tram sac Km19 (Do thi),0,350.0,19,Do thi,Tram sac giap ranh do thi - dong bang
+8,Tram sac Km24 (Dong bang),0,350.0,24,Dong bang,Tram dung nghi dong bang so 1
+9,Tram sac Km29 (Dong bang),0,300.0,29,Dong bang,Tram sac khu dan cu ven quoc lo
+10,Tram sac Km33 (Dong bang),0,400.0,33,Dong bang,Tram sac lon gan trung tam huyen
+11,Tram sac Km39 (Dong bang),0,350.0,39,Dong bang,Tram dung nghi dong bang so 2
+12,Tram sac Km43 (Dong bang),0,300.0,43,Dong bang,Tram sac khu dich vu logistics
+13,Tram sac Km47 (Dong bang),0,350.0,47,Dong bang,"Tram sac chan deo, phuc vu xe truoc khi leo doc"
+14,Tram sac Km53 (Deo nui),0,300.0,53,Deo nui,Tram sac lung chung deo so 1
+15,Tram sac Km58 (Deo nui),0,250.0,58,Deo nui,Tram sac diem dung ky thuat giua deo
+16,Tram sac Km63 (Deo nui),0,300.0,63,Deo nui,Tram sac dinh deo khu du lich
+17,Tram sac Km68 (Deo nui),0,250.0,68,Deo nui,Tram sac cua ngo xuong deo
+
+[CANH]
+u,v,chi_phi_trieu_dong,chieu_dai_km,dia_hinh,don_gia_trieu_km,ghi_chu
+1,4,210.0,4.2,Do thi,50.0,Tuyen cap ngam truc chinh TBA Do Thi - Km04
+1,5,456.0,9.5,Do thi,48.0,Tuyen cap ngam vong ngoai TBA Do Thi - Km09
+4,5,249.6,5.2,Do thi,48.0,Tuyen cap ngam doc quoc lo Km04 - Km09
+4,6,551.2,10.6,Do thi,52.0,Tuyen nhanh qua khu dan cu dong duc Km04 - Km14
+5,6,255.0,5.1,Do thi,50.0,Tuyen cap ngam truc chinh Km09 - Km14
+5,7,478.4,10.4,Do thi,46.0,Tuyen vanh dai ven do Km09 - Km19
+6,7,240.0,5.0,Do thi,48.0,Tuyen cap ngam doc quoc lo Km14 - Km19
+6,8,483.0,10.5,Do thi,46.0,Tuyen du phong chuyen tiep do thi - dong bang Km14 - Km24
+7,8,264.0,5.5,Do thi,48.0,Tuyen noi cua ngo do thi sang dong bang Km19 - Km24
+8,9,122.4,5.1,Dong bang,24.0,Duong day tren khong doc quoc lo Km24 - Km29
+8,10,240.0,9.6,Dong bang,25.0,Tuyen song song ne khu cho Km24 - Km33
+9,10,100.8,4.2,Dong bang,24.0,Duong day tren khong doc quoc lo Km29 - Km33
+9,2,160.0,6.4,Dong bang,25.0,Tuyen nhanh truc tiep Km29 ve TBA Dong Bang
+10,2,52.8,2.2,Dong bang,24.0,Tuyen truc chinh Km33 ve TBA Dong Bang
+2,11,98.4,4.1,Dong bang,24.0,Tuyen truc chinh TBA Dong Bang di Km39
+10,11,169.0,6.5,Dong bang,26.0,Tuyen du phong noi thang Km33 - Km39
+2,12,223.6,8.6,Dong bang,26.0,Tuyen nhanh tu TBA Dong Bang di Km43
+11,12,100.8,4.2,Dong bang,24.0,Duong day tren khong doc quoc lo Km39 - Km43
+11,13,229.5,8.5,Dong bang,27.0,Tuyen du phong doc kenh thuy loi Km39 - Km47
+12,13,107.5,4.3,Dong bang,25.0,Duong day tren khong toi chan deo Km43 - Km47
+13,14,435.2,6.4,Deo nui,68.0,"Tuyen leo chan deo Km47 - Km53, tru gia co"
+12,14,756.0,10.8,Deo nui,70.0,Tuyen duong vong suon nui Km43 - Km53
+14,15,378.0,5.4,Deo nui,70.0,Tuyen vuot doc da Km53 - Km58
+14,16,799.2,10.8,Deo nui,74.0,Tuyen cat song nui Km53 - Km63
+15,16,381.6,5.3,Deo nui,72.0,Tuyen deo doc quanh co Km58 - Km63
+15,17,795.0,10.6,Deo nui,75.0,Tuyen du phong suon nui Km58 - Km68
+16,17,374.4,5.2,Deo nui,72.0,Tuyen deo cao chiu gio Km63 - Km68
+16,3,729.6,9.6,Deo nui,76.0,Tuyen du phong truc tiep Km63 ve TBA Deo Nui
+17,3,299.2,4.4,Deo nui,68.0,Tuyen truc chinh Km68 ve TBA Deo Nui
